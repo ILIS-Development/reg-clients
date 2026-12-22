@@ -182,11 +182,11 @@
               </Properties>
               <BindingProperties>
                 <BindingProperty name="elements" source="roleListBean" sourcePath="${roleListFiltered}" target="tableRoles" targetPath="elements" updateStrategy="0" immediately="true">
-                  <Subbinding sourcePath="${displayValue}">
+                  <Subbinding sourcePath="${translatedDisplayValue}">
                     <BindingParameter name="javax.swing.binding.ParameterKeys.COLUMN_CLASS" value="String.class"/>
                     <BindingParameter name="javax.swing.binding.ParameterKeys.EDITABLE" value="false"/>
                   </Subbinding>
-                  <Subbinding sourcePath="${description}">
+                  <Subbinding sourcePath="${translatedDescription}">
                     <BindingParameter name="javax.swing.binding.ParameterKeys.COLUMN_CLASS" value="String.class"/>
                     <BindingParameter name="javax.swing.binding.ParameterKeys.EDITABLE" value="false"/>
                   </Subbinding>
